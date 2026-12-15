@@ -1,11 +1,11 @@
 ---
 layout: post
 title: Analysis of Work Force Turn Over Using Python
-image: "../img/posts/distribution_of_monthly_hours_average.png"
+image: "../img/1_saliford_turnover_analysis.png"
 tags: [Python, EDA, Machine learning]
 ---
 
-In this project, we analyse survey data to gather insights regarding the high emnployee turnover rate at Saliford Motors. We than construct a ML model to predict who is at risk of leaving.
+In this project, we analyse survey data to gather insights regarding the high employee turnover rate at Saliford Motors. We than construct a ML model to predict who is at risk of leaving.
 
 - [00. Project summary](#overview-summary)
     - [Context](#overview-context)
