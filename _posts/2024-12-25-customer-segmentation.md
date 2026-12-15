@@ -1,7 +1,7 @@
 ---
 layout: post
 title: The "You Are What You Eat" Customer Segmentation
-image: "../img/abc_groc/clustering-title-img.png"
+image: "../img/4_customer_segmentation.png"
 tags: [Customer Segmentation, Machine Learning, Clustering, Python]
 ---
 
