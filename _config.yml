@@ -9,7 +9,7 @@ plugins:
 #-------------------------------
 # General Site Settings
 title: Maxime Sirois
-description: "Hi, I'm <span style="color:#f58506"> Max </span>. I turn messy operational data into automated tools and clear dashboards. At Ashton, my work replaced phone ordering across 25 restaurants and cut invoice entry errors and helped accelerate multiple projects. See my projects on GitHub and download my resume."
+description: "Hi, I'm <span style='color:#f58506'> Max </span>. I turn messy operational data into automated tools and clear dashboards. At Ashton, my work replaced phone ordering across 25 restaurants and cut invoice entry errors and helped accelerate multiple projects. See my projects on GitHub and download my resume."
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
