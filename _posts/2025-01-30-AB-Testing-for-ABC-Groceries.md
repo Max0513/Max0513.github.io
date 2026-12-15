@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Assessing Campaign Performance Using Chi-Square Test For Independence
-image: "../img/abc_groc/AB_test.png"
+image: "../img/3_chi2_campaign_assessment.png"
 tags: [AB Testing, Hypothesis Testing, Chi-Square, Python]
 ---
 
