@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Predicting Customer Loyalty Using ML
-image: "../img/abc_groc/linear_regression.avif"
+image: "../img/5_predicting_customer_loyalty_regression"
 tags: [Customer Loyalty, Machine Learning, Regression, Python]
 ---
 
