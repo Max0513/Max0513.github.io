@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Analysis of Work Force Turn Over Using Python
-image: "../img/1_saliford_turnover_analysis_4x3_gris.png"
+image: "../img/1_saliford_turnover_analysis_4x3_orange.png"
 tags: [Python, EDA, Machine learning]
 ---
 
