@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Quantifying Sales Uplift With Causal Impact Analysis
-image: "../img/2_uplift_causal_impact_analysis_4x3_gris.png"
+image: "../img/2_uplift_causal_impact_analysis_4x3_orange.png"
 tags: [Causal Impact Analysis, Python]
 ---
 
